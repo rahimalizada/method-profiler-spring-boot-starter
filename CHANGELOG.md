@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.17](https://github.com/rahimalizada/method-profiler-spring-boot-starter/compare/v1.0.16...v1.0.17) (2026-12-21)
+
+
+### Dependencies
+
+* **deps-dev:** bump the minor-and-patch group with 2 updates ([#164](https://github.com/rahimalizada/method-profiler-spring-boot-starter/issues/164)) ([f66c532](https://github.com/rahimalizada/method-profiler-spring-boot-starter/commit/f66c532c703b8c3384a7230e40c964344b28c953))
+* **deps:** bump the minor-and-patch group with 3 updates ([#166](https://github.com/rahimalizada/method-profiler-spring-boot-starter/issues/166)) ([8f71cef](https://github.com/rahimalizada/method-profiler-spring-boot-starter/commit/8f71cefaa43db631650a3d46dcdd3fb9235cb268))
+
 ## [1.0.16](https://github.com/rahimalizada/method-profiler-spring-boot-starter/compare/v1.0.15...v1.0.16) (2026-12-09)
 
 
