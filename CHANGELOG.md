@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.18](https://github.com/rahimalizada/method-profiler-spring-boot-starter/compare/v1.0.17...v1.0.18) (2026-12-26)
+
+
+### Dependencies
+
+* **deps-dev:** bump org.apache.maven.plugins:maven-source-plugin from 3.4.0 to 3.5.0 in the minor-and-patch group ([#170](https://github.com/rahimalizada/method-profiler-spring-boot-starter/issues/170)) ([35113c5](https://github.com/rahimalizada/method-profiler-spring-boot-starter/commit/35113c51d7545b9b12e82c76d9f1c06593b64e66))
+
 ## [1.0.17](https://github.com/rahimalizada/method-profiler-spring-boot-starter/compare/v1.0.16...v1.0.17) (2026-12-21)
 
 
